@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Once In A Moment Event Management - Creating Unforgettable Events in Kochi. Premium event planning, corporate events, weddings, and video production.">
+    <title>Once In A Moment Event Management | Kochi</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800&family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <header id="main-header" class="header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="#home">
+                    <span>O</span>nce In A <span>M</span>oment
+                </a>
+            </div>
+
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-cta">
+                <a href="tel:8848148696" class="phone-link"><i class="fas fa-phone-alt"></i> 8848148696</a>
+                <a href="contact.html" class="btn btn-primary btn-sm">Get Quote</a>
+            </div>
+
+            <div class="mobile-toggle" id="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+        <div class="close-menu" id="close-menu"><i class="fas fa-times"></i></div>
+        <ul class="mobile-nav-list">
+            <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+            <li><a href="about.html" class="mobile-nav-link">About Us</a></li>
+            <li><a href="services.html" class="mobile-nav-link">Services</a></li>
+            <li><a href="gallery.html" class="mobile-nav-link">Gallery</a></li>
+            <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+            <li><a href="tel:8848148696" class="mobile-nav-link text-gold"><i class="fas fa-phone-alt"></i>
+                    8848148696</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="video-container">
+            <!-- We simulate a rotating background video/image via CSS/JS -->
+            <div class="hero-bg bg-active"
+                style="background-image: url('https://images.unsplash.com/photo-1511795409834-432f7a140d39?q=80&w=1920&auto=format&fit=crop');">
+            </div>
+            <div class="hero-bg"
+                style="background-image: url('https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1920&auto=format&fit=crop');">
+            </div>
+            <div class="hero-bg"
+                style="background-image: url('https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=1920&auto=format&fit=crop');">
+            </div>
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="hero-content">
+            <h1 class="hero-title reveal-up">
+                <span class="gold-text">Once In A Moment</span><br>
+                Event Management
+            </h1>
+            <p class="hero-subtitle reveal-up delay-1">Creating Unforgettable Events in Kochi</p>
+
+            <div class="hero-buttons reveal-up delay-2">
+                <a href="contact.html" class="btn btn-primary btn-large">Plan Your Event</a>
+                <a href="tel:8848148696" class="btn btn-outline btn-large">Call Now</a>
+            </div>
+
+            <div class="hero-counters reveal-up delay-3">
+                <div class="counter-box">
+                    <span class="counter" data-target="500">0</span><span class="plus">+</span>
+                    <p>Events Completed</p>
+                </div>
+                <div class="counter-box">
+                    <span class="counter" data-target="1000">0</span><span class="plus">+</span>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="counter-box">
+                    <span class="counter" data-target="10">0</span><span class="plus">+</span>
+                    <p>Years of Experience</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <a href="#about">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <p>Scroll Down</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="section about">
+        <div class="container" style="max-width: 1200px; margin: 0 auto;">
+            <div class="about-grid"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 50px; align-items: center;">
+                <div class="about-text reveal-up">
+                    <h2 class="section-title" style="text-align: left;"><span class="gold-text">Once In A Moment</span>
+                    </h2>
+                    <h3 class="section-subtitle" style="text-align: left;">Premium Event Planning in Kochi</h3>
+                    <p style="margin-bottom: 20px; font-size: 1.1rem; color: var(--color-text-muted);">
+                        Once In A Moment Event Management is a premium event planning and production company based in
+                        Kochi. We specialize in creating unforgettable experiences through creative planning, flawless
+                        execution, and cinematic event coverage.
+                    </p>
+                    <p style="margin-bottom: 30px; font-size: 1.1rem; color: var(--color-text-muted);">
+                        From grand weddings and corporate events to private celebrations and large public programs, our
+                        dedicated team transforms every event into a memorable moment.
+                    </p>
+                    <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+                        <a href="services.html" class="btn btn-outline">Explore Services</a>
+                        <a href="contact.html" class="btn btn-primary">Book Consultation</a>
+                    </div>
+                </div>
+                <div class="about-image reveal-up delay-1"
+                    style="position: relative; border-radius: 12px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.5);">
+                    <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1200&auto=format&fit=crop"
+                        alt="Premium Wedding Setup"
+                        style="width: 100%; height: auto; display: block; filter: brightness(0.8); transition: var(--transition-slow);">
+                    <div
+                        style="position: absolute; bottom: 0; left: 0; width: 100%; padding: 20px; background: linear-gradient(transparent, rgba(0,0,0,0.9));">
+                        <h4 style="color: var(--color-primary); font-family: var(--font-brand); letter-spacing: 1px;">
+                            Flawless Execution</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services" style="background-color: var(--color-bg-semi);">
+        <div class="container" style="max-width: 1400px; margin: 0 auto;">
+            <h2 class="section-title reveal-up">Our <span class="gold-text">Services</span></h2>
+            <p class="section-subtitle reveal-up delay-1">Comprehensive Event & Production Solutions</p>
+
+            <div class="services-grid"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px; margin-top: 50px;">
+
+                <!-- Service 1 -->
+                <div class="service-card reveal-up">
+                    <div class="service-icon"><i class="fas fa-briefcase"></i></div>
+                    <div class="service-content">
+                        <h3>1. Corporate Events</h3>
+                        <ul class="service-list">
+                            <li>Product Launches & Annual Days</li>
+                            <li>Conferences & Seminars</li>
+                            <li>Business & Networking Meetups</li>
+                            <li>Award Nights & Trade Shows</li>
+                            <li class="includes-title">Includes:</li>
+                            <li class="includes-item">Budget planning, venue, vendor coordination, on-site management.
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="service-hover-bg"></div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card reveal-up delay-1">
+                    <div class="service-icon"><i class="fas fa-rings-wedding"></i><i class="fas fa-heart"></i></div>
+                    <div class="service-content">
+                        <h3>2. Wedding Events</h3>
+                        <ul class="service-list">
+                            <li>Destination & Luxury Weddings</li>
+                            <li>Engagement & Save the Date</li>
+                            <li>Haldi, Mehndi, Sangeet</li>
+                            <li>Reception & After-Party</li>
+                            <li class="includes-title">Includes:</li>
+                            <li class="includes-item">Theme design, timeline, vendor & guest management, décor setup.
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="service-hover-bg"></div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card reveal-up delay-2">
+                    <div class="service-icon"><i class="fas fa-video"></i></div>
+                    <div class="service-content">
+                        <h3>3. Video Production</h3>
+                        <ul class="service-list">
+                            <li>Cinematic Wedding Films</li>
+                            <li>Corporate Profile Videos</li>
+                            <li>Ad Films & Reels</li>
+                            <li>Live Streaming (YT/FB)</li>
+                            <li class="includes-title">Styles:</li>
+                            <li class="includes-item">Cinematic storytelling, documentary, drone, multi-camera.</li>
+                        </ul>
+                    </div>
+                    <div class="service-hover-bg"></div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card reveal-up">
+                    <div class="service-icon"><i class="fas fa-film"></i></div>
+                    <div class="service-content">
+                        <h3>4. Post Production</h3>
+                        <ul class="service-list">
+                            <li>Cinematic Video Editing</li>
+                            <li>Color Grading & Sound Design</li>
+                            <li>Motion Graphics</li>
+                            <li>Live event hybrid setups</li>
+                        </ul>
+                    </div>
+                    <div class="service-hover-bg"></div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card reveal-up delay-1">
+                    <div class="service-icon"><i class="fas fa-lightbulb"></i></div>
+                    <div class="service-content">
+                        <h3>5. Event Production & Logistics</h3>
+                        <ul class="service-list">
+                            <li>Stage Fabrication & LED Walls</li>
+                            <li>Sound & DMX Lighting</li>
+                            <li>Theme & Floral Décor</li>
+                            <li>Artist & Celebrity Management</li>
+                        </ul>
+                    </div>
+                    <div class="service-hover-bg"></div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card reveal-up delay-2">
+                    <div class="service-icon"><i class="fas fa-glass-cheers"></i></div>
+                    <div class="service-content">
+                        <h3>6. Private & Social Events</h3>
+                        <ul class="service-list">
+                            <li>Birthday Parties & Anniversaries</li>
+                            <li>House Warming & Baby Showers</li>
+                            <li>Government/Institutional Events</li>
+                            <li>Digital & Promotion Add-ons</li>
+                        </ul>
+                    </div>
+                    <div class="service-hover-bg"></div>
+                </div>
+
+            </div>
+
+            <div style="text-align: center; margin-top: 60px; display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;"
+                class="reveal-up">
+                <a href="contact.html" class="btn btn-primary btn-large">Get Detailed Quote</a>
+                <a href="gallery.html" class="btn btn-outline btn-large">View Our Work</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery">
+        <div class="container" style="max-width: 1400px; margin: 0 auto;">
+            <h2 class="section-title reveal-up">Event <span class="gold-text">Gallery</span></h2>
+            <p class="section-subtitle reveal-up delay-1">Unforgettable Moments Captured</p>
+
+            <div class="masonry-grid reveal-up delay-2">
+                <div class="masonry-item item-large">
+                    <img src="https://images.unsplash.com/photo-1511556532299-8f662fc26c06?q=80&w=800&auto=format&fit=crop"
+                        alt="Premium Event Setup">
+                    <div class="gallery-overlay"><span>Luxury Weddings</span></div>
+                </div>
+                <div class="masonry-item">
+                    <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=800&auto=format&fit=crop"
+                        alt="Corporate Event Setup">
+                    <div class="gallery-overlay"><span>Corporate Events</span></div>
+                </div>
+                <div class="masonry-item">
+                    <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=800&auto=format&fit=crop"
+                        alt="Bridal Setup">
+                    <div class="gallery-overlay"><span>Photography</span></div>
+                </div>
+                <div class="masonry-item">
+                    <img src="https://images.unsplash.com/photo-1549451371-64aa98a6f660?q=80&w=800&auto=format&fit=crop"
+                        alt="Live Performance">
+                    <div class="gallery-overlay"><span>Live Productions</span></div>
+                </div>
+                <div class="masonry-item item-wide">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200&auto=format&fit=crop"
+                        alt="Grand Stage Lighting">
+                    <div class="gallery-overlay"><span>Stage & Lighting</span></div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 50px;">
+                <a href="contact.html" class="btn btn-outline">View More on Instagram</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section testimonials"
+        style="background-color: var(--color-bg-semi); overflow: hidden;">
+        <div class="container" style="max-width: 1000px; margin: 0 auto; text-align: center;">
+            <p class="section-subtitle reveal-up">Client Testimonials</p>
+            <h2 class="section-title reveal-up delay-1"
+                style="font-size: clamp(1.8rem, 3vw, 2.5rem); margin-bottom: 50px;">What People Say About <span
+                    class="gold-text">Us</span></h2>
+
+            <div class="testimonial-slider reveal-up delay-2">
+                <div class="testimonial-track">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide active">
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="testimonial-text">"Once In A Moment transformed our corporate annual day into a
+                            cinematic experience. The stage, the lighting, everything was just perfect. Highly
+                            recommended!"</p>
+                        <h4 class="client-name">Rajesh Kumar</h4>
+                        <span class="client-event">Corporate Annual Day</span>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="testimonial-text">"Our wedding was a dream come true because of their flawless
+                            execution. The décor was exactly how we pictured it, and the video production team was
+                            incredible."</p>
+                        <h4 class="client-name">Anjali & Vikram</h4>
+                        <span class="client-event">Luxury Wedding</span>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide">
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="testimonial-text">"The best event management team in Kochi! Their attention to detail
+                            and ability to handle everything so smoothly is commendable."</p>
+                        <h4 class="client-name">Mohammed Tariq</h4>
+                        <span class="client-event">Product Launch Event</span>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <div class="slider-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global CTA Banner -->
+    <section class="section cta-banner"
+        style="background: linear-gradient(135deg, var(--color-bg-dark) 0%, var(--color-secondary) 150%); padding: 80px 5%; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); border-bottom: 1px solid rgba(255,255,255,0.05);">
+        <div class="container reveal-up" style="max-width: 800px; margin: 0 auto;">
+            <h2 class="section-title" style="margin-bottom: 20px;">Ready to create something <span
+                    class="gold-text">Extraordinary?</span></h2>
+            <p style="font-size: 1.2rem; color: var(--color-text-muted); margin-bottom: 40px;">Let's turn your vision
+                into a cinematic reality. Contact us today to secure your date.</p>
+            <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                <a href="contact.html" class="btn btn-primary btn-large">Start Planning Now</a>
+                <a href="tel:8848148696" class="btn btn-outline btn-large">Talk to an Expert</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container" style="max-width: 1200px; margin: 0 auto;">
+            <div class="contact-wrapper"
+                style="display: flex; flex-wrap: wrap; gap: 50px; background: rgba(255,255,255,0.02); border-radius: 12px; border: 1px solid rgba(255,255,255,0.05); overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.5);">
+
+                <div class="contact-info reveal-up"
+                    style="flex: 1; min-width: 300px; padding: 50px; background: linear-gradient(135deg, rgba(74, 20, 140, 0.4), rgba(10, 10, 10, 0.9)); position: relative;">
+                    <h2 class="section-title" style="text-align: left; font-size: 2.5rem;">Get In <span
+                            class="gold-text">Touch</span></h2>
+                    <p style="color: var(--color-text-muted); margin-bottom: 40px;">Ready to create an unforgettable
+                        experience? Reach out to us to plan your next big event.</p>
+
+                    <div class="info-item" style="display: flex; align-items: center; gap: 20px; margin-bottom: 30px;">
+                        <div class="icon-circle"
+                            style="width: 50px; height: 50px; border-radius: 50%; background: rgba(255,215,0,0.1); display: flex; align-items: center; justify-content: center; color: var(--color-primary); font-size: 1.2rem;">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4 style="font-family: var(--font-brand); margin-bottom: 5px;">Head Office</h4>
+                            <p style="color: var(--color-text-muted);">Kochi, Kerala, India</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item" style="display: flex; align-items: center; gap: 20px; margin-bottom: 30px;">
+                        <div class="icon-circle"
+                            style="width: 50px; height: 50px; border-radius: 50%; background: rgba(255,215,0,0.1); display: flex; align-items: center; justify-content: center; color: var(--color-primary); font-size: 1.2rem;">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div>
+                            <h4 style="font-family: var(--font-brand); margin-bottom: 5px;">Phone</h4>
+                            <a href="tel:8848148696"
+                                style="color: var(--color-text-muted); transition: color var(--transition-fast);"
+                                onmouseover="this.style.color='var(--color-primary)'"
+                                onmouseout="this.style.color='var(--color-text-muted)'">8848148696</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container reveal-up delay-1"
+                    style="flex: 1.5; min-width: 300px; padding: 50px;">
+                    <form class="contact-form"
+                        onsubmit="event.preventDefault(); alert('Message sent successfully! We will get back to you soon.');">
+                        <div class="form-group" style="margin-bottom: 25px;">
+                            <input type="text" placeholder="Your Name" required class="form-control">
+                        </div>
+                        <div class="form-group" style="margin-bottom: 25px;">
+                            <input type="tel" placeholder="Your Phone Number" required class="form-control">
+                        </div>
+                        <div class="form-group" style="display: flex; gap: 25px; margin-bottom: 25px; flex-wrap: wrap;">
+                            <input type="text" placeholder="Event Type (e.g., Wedding)" required class="form-control"
+                                style="flex: 1; min-width: 200px;">
+                            <input type="text" placeholder="Estimated Event Date" class="form-control"
+                                onfocus="(this.type='date')" onblur="(this.type='text')"
+                                style="flex: 1; min-width: 200px;">
+                        </div>
+                        <div class="form-group" style="margin-bottom: 25px;">
+                            <textarea placeholder="Tell us more about your event requirements..." rows="5" required
+                                class="form-control" style="resize: vertical;"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large" style="width: 100%;">Request Event
+                            Quote</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer"
+        style="background-color: #050505; border-top: 1px solid rgba(255,255,255,0.05); padding: 80px 5% 30px;">
+        <div class="container"
+            style="max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 50px; margin-bottom: 50px;">
+
+            <div class="footer-col">
+                <div class="logo" style="margin-bottom: 20px;">
+                    <a href="index.html"
+                        style="font-family: var(--font-brand); font-size: 1.2rem; font-weight: 800; letter-spacing: 2px; text-transform: uppercase;">
+                        <span class="gold-text" style="font-size: 1.8rem; font-family: var(--font-heading);">O</span>nce
+                        In A <span class="gold-text"
+                            style="font-size: 1.8rem; font-family: var(--font-heading);">M</span>oment
+                    </a>
+                </div>
+                <p style="color: var(--color-text-muted); margin-bottom: 25px; max-width: 300px;">Creating Unforgettable
+                    Events in Kochi. Your premium partner for weddings, corporate events, and video production.</p>
+                <div class="social-links" style="display: flex; gap: 15px;">
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4
+                    style="font-family: var(--font-brand); font-size: 1.2rem; margin-bottom: 25px; position: relative; padding-bottom: 10px; border-bottom: 2px solid rgba(255,215,0,0.3); display: inline-block;">
+                    Quick Links</h4>
+                <ul style="display: flex; flex-direction: column; gap: 12px;">
+                    <li><a href="about.html" class="footer-link">About Us</a></li>
+                    <li><a href="gallery.html" class="footer-link">Event Gallery</a></li>
+                    <li><a href="#testimonials" class="footer-link">Testimonials</a></li>
+                    <li><a href="contact.html" class="footer-link">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4
+                    style="font-family: var(--font-brand); font-size: 1.2rem; margin-bottom: 25px; position: relative; padding-bottom: 10px; border-bottom: 2px solid rgba(255,215,0,0.3); display: inline-block;">
+                    Services</h4>
+                <ul style="display: flex; flex-direction: column; gap: 12px;">
+                    <li><a href="services.html" class="footer-link">Weddings</a></li>
+                    <li><a href="services.html" class="footer-link">Corporate Events</a></li>
+                    <li><a href="services.html" class="footer-link">Video Production</a></li>
+                    <li><a href="services.html" class="footer-link">Event Logistics</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4
+                    style="font-family: var(--font-brand); font-size: 1.2rem; margin-bottom: 25px; position: relative; padding-bottom: 10px; border-bottom: 2px solid rgba(255,215,0,0.3); display: inline-block;">
+                    Contact Info</h4>
+                <ul style="display: flex; flex-direction: column; gap: 15px;">
+                    <li style="display: flex; gap: 15px; color: var(--color-text-muted);">
+                        <i class="fas fa-map-marker-alt" style="color: var(--color-primary); margin-top: 5px;"></i>
+                        <span>Kochi,<br>Kerala, India</span>
+                    </li>
+                    <li style="display: flex; gap: 15px; color: var(--color-text-muted); align-items: center;">
+                        <i class="fas fa-phone-alt" style="color: var(--color-primary);"></i>
+                        <a href="tel:8848148696" class="footer-link"
+                            style="font-size: 1.1rem; color: #fff;">8848148696</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom"
+            style="text-align: center; padding-top: 25px; border-top: 1px solid rgba(255,255,255,0.05); color: var(--color-text-muted); font-size: 0.9rem;">
+            <p>&copy; 2026 Once In A Moment Event Management. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/918848148696" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
